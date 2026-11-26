@@ -31,3 +31,5 @@ npm-debug.log
 
 # Ignore this noise:
 .DS_Store
+config.bat
+node_modules
